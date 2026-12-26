@@ -67,19 +67,45 @@ summary span{font-weight:500;font-size:13px;color:var(--muted);margin-left:8px}
 footer{border-top:1px solid var(--border);padding:28px 0 40px;text-align:center;color:var(--muted);font-size:14px}
 @media(max-width:700px){.grid-2,.contact{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}
 header{grid-template-columns:1fr;text-align:center;gap:22px;padding:40px 0 32px}header img{width:140px;height:140px;margin:auto}.buttons{justify-content:center}.brand{display:none}.card{padding:18px}}
+
+/* polish */
+section{border-top:0;padding:44px 0}
+h2::after{content:"";display:block;width:48px;height:4px;border-radius:4px;margin-top:10px;background:linear-gradient(90deg,var(--accent),#38bdf8)}
+nav{backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 85%,transparent)}
+.links a.active{color:var(--accent);box-shadow:0 2px 0 var(--accent)}
+.hero{background:radial-gradient(circle at 85% 0,rgba(56,189,248,.28),transparent 45%),linear-gradient(135deg,#0b3b45,#0f766e);color:#fff}
+.hero header{padding-top:68px;padding-bottom:68px}
+.hero .tagline{color:#d5efec}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8ee5d8;margin-bottom:8px}
+.hero img{width:200px;height:200px;border:5px solid #fff;box-shadow:0 0 0 8px rgba(255,255,255,.18),0 18px 40px rgba(0,0,0,.3)}
+.hero .btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);color:#fff}
+.hero .btn:hover{background:rgba(255,255,255,.22);border-color:#fff}
+.hero .btn.primary{background:#fff;border-color:#fff;color:#0b3b45}
+.card{border-radius:14px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 12px 28px rgba(15,118,110,.14)}
+.stat{border-top:3px solid var(--accent)}
+.timeline{border-left:2px solid var(--border);padding-left:24px;margin-left:6px}
+.timeline>*{position:relative}
+.timeline>*::before{content:"";position:absolute;left:-32px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.js section{opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.js section.show{opacity:1;transform:none}
+@media(max-width:700px){.hero header{padding-top:40px;padding-bottom:40px}.hero img{width:150px;height:150px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js section{opacity:1;transform:none}.card:hover{transform:none}}
+@media print{.js section{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <nav aria-label="Main"><div class="wrap"><a class="brand" href="#top">Sk Arafat Hossain</a><div class="links"><a href="#about">About</a><a href="#interests">Interests</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
-<main class="wrap" id="top">
-<header>
+<div id="top" class="hero"><header class="wrap">
 <img src="photo.png" alt="Sk Arafat Hossain">
 <div>
+<p class="eyebrow">Environmental Science · JUST, Bangladesh</p>
 <h1>Sk Arafat Hossain</h1>
 <p class="tagline">Environmental science researcher from Bangladesh, working on soil and water quality, heavy metal contamination and health risk.</p>
 <div class="buttons"><a class="btn primary" href="cv.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Download CV</a><a class="btn" href="mailto:s.a.hossain.just@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a class="btn" href="https://orcid.org/0009-0006-1464-7341" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>ORCID</a><a class="btn" href="https://scholar.google.com/citations?user=g6sSQAYAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5"/></svg>Scholar</a><a class="btn" href="https://www.researchgate.net/profile/Sk-Arafat-Hossain" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>ResearchGate</a><a class="btn" href="https://www.linkedin.com/in/sk-arafat-hossain-r1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>LinkedIn</a></div>
 </div>
-</header>
+</header></div>
+<main class="wrap">
 <section id="about">
 <h2>About</h2>
 <div class="card"><p>I hold bachelor's and master's degrees in Environmental Science from Jashore University of Science and Technology (JUST), where I gained a strong foundation in environmental systems, sustainability and scientific research.</p><p>My research focuses on soil and water quality and on emerging contaminants in food. I now aim to pursue higher studies to expand my expertise and contribute to meaningful environmental initiatives.</p></div><div class="stats"><div class="card stat"><b>295</b><span>Citations</span></div><div class="card stat"><b>11</b><span>h-index</span></div><div class="card stat"><b>11</b><span>i10-index</span></div><div class="card stat"><b>7.5</b><span>IELTS</span></div></div><p class="note">Citation figures from Google Scholar, November 2026.</p>
@@ -90,7 +116,7 @@ header{grid-template-columns:1fr;text-align:center;gap:22px;padding:40px 0 32px}
 </section>
 <section id="research">
 <h2>Research Experience</h2>
-<div class="stack"><article class="card"><div class="row-head"><h3>Graduate Research Assistant</h3><span class="date">2023 – Present</span></div><p class="meta">Environmental Science Lab, Jashore University of Science and Technology</p><ul><li>Water quality monitoring and pollution source identification in several rivers of Bangladesh</li><li>Evaluation of groundwater contamination patterns in peri-urban and urban areas</li><li>Heavy metal toxicity assessment in fish, fruits, cereals and pulses</li><li>Soil quality index (SQI) assessments across northeastern and coastal regions</li><li>Nanoparticles, humic acid and nanocellulose for sustainable agriculture</li></ul></article><article class="card"><div class="row-head"><h3>Research Assistant (Internship)</h3><span class="date">2023</span></div><p class="meta">Asia Arsenic Network Bangladesh, Jashore</p><ul><li>Hands-on training in water and soil quality assessment, advanced analytical instruments and sample collection</li><li>Arsenic and other toxic metal contamination in groundwater systems</li></ul></article></div>
+<div class="stack timeline"><article class="card"><div class="row-head"><h3>Graduate Research Assistant</h3><span class="date">2023 – Present</span></div><p class="meta">Environmental Science Lab, Jashore University of Science and Technology</p><ul><li>Water quality monitoring and pollution source identification in several rivers of Bangladesh</li><li>Evaluation of groundwater contamination patterns in peri-urban and urban areas</li><li>Heavy metal toxicity assessment in fish, fruits, cereals and pulses</li><li>Soil quality index (SQI) assessments across northeastern and coastal regions</li><li>Nanoparticles, humic acid and nanocellulose for sustainable agriculture</li></ul></article><article class="card"><div class="row-head"><h3>Research Assistant (Internship)</h3><span class="date">2023</span></div><p class="meta">Asia Arsenic Network Bangladesh, Jashore</p><ul><li>Hands-on training in water and soil quality assessment, advanced analytical instruments and sample collection</li><li>Arsenic and other toxic metal contamination in groundwater systems</li></ul></article></div>
 </section>
 <section id="publications">
 <h2>Publications</h2>
@@ -98,7 +124,7 @@ header{grid-template-columns:1fr;text-align:center;gap:22px;padding:40px 0 32px}
 </section>
 <section id="education">
 <h2>Education</h2>
-<div class="stack"><div class="card"><div class="row-head"><h3>Master of Science in Environmental Science</h3><span class="date">2026</span></div><p class="meta">Jashore University of Science and Technology · CGPA 3.86/4.00 · Rank 5/40</p><p><b>Thesis:</b> Assessment of macronutrient status, soil organic carbon, and the risk of heavy metal contamination in the soils of the Sundarbans polyhaline zone, Bangladesh.<br><b>Advisor:</b> Fariha Farzana</p></div><div class="card"><div class="row-head"><h3>Bachelor of Science in Environmental Science</h3><span class="date">2024</span></div><p class="meta">Jashore University of Science and Technology · CGPA 3.72/4.00 (last three years 3.82) · Rank 7/45</p><p><b>Thesis (submitted):</b> Soil Quality Assessment Across Depths in Agricultural Fields Using PCA-Weighted Indices: A Case Study from Southwestern Bangladesh.<br><b>Advisor:</b> Mohammed Sadid Hossain</p></div><div class="card"><div class="row-head"><h3>Higher Secondary Certificate, Science</h3><span class="date">2017</span></div><p class="meta">Khan Bahadur Ahsanullah College, Satkhira</p></div></div>
+<div class="stack timeline"><div class="card"><div class="row-head"><h3>Master of Science in Environmental Science</h3><span class="date">2026</span></div><p class="meta">Jashore University of Science and Technology · CGPA 3.86/4.00 · Rank 5/40</p><p><b>Thesis:</b> Assessment of macronutrient status, soil organic carbon, and the risk of heavy metal contamination in the soils of the Sundarbans polyhaline zone, Bangladesh.<br><b>Advisor:</b> Fariha Farzana</p></div><div class="card"><div class="row-head"><h3>Bachelor of Science in Environmental Science</h3><span class="date">2024</span></div><p class="meta">Jashore University of Science and Technology · CGPA 3.72/4.00 (last three years 3.82) · Rank 7/45</p><p><b>Thesis (submitted):</b> Soil Quality Assessment Across Depths in Agricultural Fields Using PCA-Weighted Indices: A Case Study from Southwestern Bangladesh.<br><b>Advisor:</b> Mohammed Sadid Hossain</p></div><div class="card"><div class="row-head"><h3>Higher Secondary Certificate, Science</h3><span class="date">2017</span></div><p class="meta">Khan Bahadur Ahsanullah College, Satkhira</p></div></div>
 </section>
 <section id="training">
 <h2>Training and Certifications</h2>
@@ -118,5 +144,14 @@ header{grid-template-columns:1fr;text-align:center;gap:22px;padding:40px 0 32px}
 </section>
 </main>
 <footer>© 2026 Sk Arafat Hossain · <a href="cv.pdf">Curriculum Vitae (PDF)</a></footer>
+<script>
+if("IntersectionObserver" in window){
+  document.documentElement.classList.add("js");
+  var links=document.querySelectorAll(".links a");
+  var reveal=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)x.target.classList.add("show")})},{rootMargin:"0px 0px -40px 0px"});
+  var spy=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)links.forEach(function(a){a.classList.toggle("active",a.hash==="#"+x.target.id)})})},{rootMargin:"-30% 0px -65% 0px"});
+  document.querySelectorAll("section").forEach(function(el){reveal.observe(el);spy.observe(el)});
+}
+</script>
 </body>
 </html>
